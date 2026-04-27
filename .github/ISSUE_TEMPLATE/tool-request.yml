@@ -1,0 +1,66 @@
+name: Add a tool to the catalog
+description: Suggest a new security tool to include in Red Arsenal.
+labels: ["tool-request"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Tool name
+    validations:
+      required: true
+  - type: input
+    id: repo
+    attributes:
+      label: Repository or homepage URL
+      placeholder: "https://github.com/owner/tool"
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Best-fit category
+      options:
+        - Anonymity & Privacy
+        - OSINT & Information Gathering
+        - Modern Recon (ProjectDiscovery)
+        - Web Application Testing
+        - API & GraphQL
+        - Cloud Security
+        - Container & Kubernetes
+        - Mobile Application Testing
+        - Wireless & SDR
+        - Forensics & DFIR
+        - Reverse Engineering
+        - Exploitation Frameworks
+        - Password & Hash Attacks
+        - Phishing & Social Engineering
+        - Hardware & IoT
+        - Steganography
+        - AI / LLM Red Team
+        - Supply Chain Security
+        - Blue Team & Detection
+        - CTF Helpers
+        - Reporting & Notes
+        - Automation & Workflows
+        - (suggest a new category — describe below)
+    validations:
+      required: true
+  - type: input
+    id: install
+    attributes:
+      label: Install command (preferred)
+      placeholder: "pipx install foo  /  sudo apt install -y foo  /  go install ..."
+  - type: textarea
+    id: desc
+    attributes:
+      label: One-line description (under ~90 chars)
+    validations:
+      required: true
+  - type: textarea
+    id: criteria
+    attributes:
+      label: Why does this tool meet the inclusion criteria?
+      description: |
+        See CONTRIBUTING.md — public, maintained, legitimate authorized-use case.
+    validations:
+      required: true

@@ -1,0 +1,40 @@
+name: Bug report
+description: Something in the launcher or installer is broken.
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Describe the bug. Include the exact command you ran.
+      placeholder: |
+        I ran `python3 arsenal.py` and selected category 6, then …
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: doctor
+    attributes:
+      label: Output of `python3 arsenal.py --doctor`
+      render: shell
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: OS / distro
+      placeholder: "Kali 2024.4 / Ubuntu 22.04 / macOS 14.4 / WSL2 Debian"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Red Arsenal version
+      placeholder: "v1.0.0 (output of `python3 arsenal.py --version`)"
+    validations:
+      required: true

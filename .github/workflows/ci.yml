@@ -1,0 +1,28 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    name: validate-catalog
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ["3.8", "3.10", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Python ${{ matrix.python }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Validate catalog
+        run: python3 arsenal.py --validate
+      - name: Smoke-run --list / --search / --version
+        run: |
+          python3 arsenal.py --version
+          python3 arsenal.py --list | head -n 5
+          python3 arsenal.py --search nuclei

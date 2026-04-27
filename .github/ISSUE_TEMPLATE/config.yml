@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security advisory (private)
+    url: https://github.com/SharpWizard/red-arsenal/security/advisories/new
+    about: Reporting a security bug in the launcher itself.
+  - name: Discussions
+    url: https://github.com/SharpWizard/red-arsenal/discussions
+    about: Ask questions, share workflows, vote on the roadmap.
