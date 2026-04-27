@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
-"""Red Arsenal — entry point.
+"""HaxBox — entry point.
 
-Run `python3 arsenal.py` to launch the TUI.
+Run `python3 haxbox.py` to launch the TUI.
 Stdlib only.
 """
 from __future__ import annotations
 
 import sys
-from arsenal.cli import main
+from haxbox.cli import main
 
 if __name__ == "__main__":
     sys.exit(main())

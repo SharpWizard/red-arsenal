@@ -1,8 +1,8 @@
 """Tool installer.
 
 Runs each tool's stated install command in a subshell. The user is shown the
-command and asked to confirm — Red Arsenal never installs anything silently.
-State is persisted to ~/.arsenal/installed.json so `--list-installed` works.
+command and asked to confirm — HaxBox never installs anything silently.
+State is persisted to ~/.haxbox/installed.json so `--list-installed` works.
 """
 from __future__ import annotations
 
@@ -15,7 +15,7 @@ from pathlib import Path
 from .colors import bold, cyan, dim, green, red, yellow
 
 
-STATE_DIR = Path.home() / ".arsenal"
+STATE_DIR = Path.home() / ".haxbox"
 STATE_FILE = STATE_DIR / "installed.json"
 
 
@@ -45,7 +45,7 @@ def install_tool(tool) -> None:
     print()
     if tool.install.startswith("sudo"):
         print(yellow("  ⚠ This command requires root."))
-    print(dim("  Red Arsenal will run this in your shell. You can Ctrl-C to abort."))
+    print(dim("  HaxBox will run this in your shell. You can Ctrl-C to abort."))
     confirm = input(f"  Proceed? [{cyan('y')}/N] ").strip().lower()
     if confirm not in ("y", "yes"):
         print(dim("  cancelled."))

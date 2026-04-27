@@ -2,12 +2,12 @@
 
 This file is a flat reference. The same data is rendered in the
 [README](../README.md#-categories) with collapsible sections, and is the
-source-of-truth in [`arsenal/data/tools.py`](../arsenal/data/tools.py).
+source-of-truth in [`haxbox/data/tools.py`](../haxbox/data/tools.py).
 
 To regenerate this file from the catalog:
 
 ```bash
-python3 arsenal.py --list | column -t -s $'\t'
+python3 haxbox.py --list | column -t -s $'\t'
 ```
 
 ## Categories

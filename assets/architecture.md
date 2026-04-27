@@ -7,20 +7,20 @@ flowchart TB
     end
 
     subgraph entry[" Entry points "]
-        CLI[arsenal.py · TUI]
+        CLI[haxbox.py · TUI]
         Flag1[--list / --search / --doctor / --validate]
         Curl[install.sh / install.ps1]
     end
 
     subgraph core[" Core "]
-        Catalog[(arsenal/data/tools.py<br/>23 categories · 200+ tools)]
-        Installer[Installer Engine<br/>arsenal/installer.py]
-        Doctor[Environment Doctor<br/>arsenal/doctor.py]
-        Colors[arsenal/colors.py]
+        Catalog[(haxbox/data/tools.py<br/>23 categories · 200+ tools)]
+        Installer[Installer Engine<br/>haxbox/installer.py]
+        Doctor[Environment Doctor<br/>haxbox/doctor.py]
+        Colors[haxbox/colors.py]
     end
 
     subgraph state[" State "]
-        Installed[(~/.arsenal/installed.json)]
+        Installed[(~/.haxbox/installed.json)]
     end
 
     subgraph external[" External "]
@@ -55,13 +55,13 @@ flowchart TB
 
 ## Design notes
 
-- **Single source of truth.** `arsenal/data/tools.py` defines every tool. All
+- **Single source of truth.** `haxbox/data/tools.py` defines every tool. All
   rendered output (TUI, README sections, docs) is derived from it.
 - **Stdlib only.** The launcher has zero runtime dependencies. `requirements.txt`
   exists for optional richer UI (`rich`, `questionary`) but isn't needed.
 - **No silent installs.** The installer prints the exact command and asks for
   confirmation before running anything.
-- **State is local.** `~/.arsenal/installed.json` tracks what's been installed
+- **State is local.** `~/.haxbox/installed.json` tracks what's been installed
   through the launcher; it never phones home.
-- **No bundled exploits.** Red Arsenal catalogs upstream tools — it does not
+- **No bundled exploits.** HaxBox catalogs upstream tools — it does not
   redistribute payloads, shellcode, or evasion logic.

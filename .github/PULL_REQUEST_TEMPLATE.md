@@ -8,7 +8,7 @@
 
 ## Validation
 
-- [ ] `python3 arsenal.py --validate` passes
+- [ ] `python3 haxbox.py --validate` passes
 - [ ] If adding a tool: install command tested on Kali / Ubuntu / macOS / WSL2 (mark which)
 - [ ] If adding a tool: meets inclusion criteria in CONTRIBUTING.md
 

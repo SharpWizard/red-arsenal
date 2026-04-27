@@ -1,4 +1,4 @@
-"""Canonical Red Arsenal catalog.
+"""Canonical HaxBox catalog.
 
 The TUI, README generator, and docs are all derived from this single file.
 Add a tool: append a Tool(...) to the appropriate category list. That's it.

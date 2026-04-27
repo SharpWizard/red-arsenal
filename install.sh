@@ -1,10 +1,10 @@
 #!/usr/bin/env bash
-# Red Arsenal — one-line installer for Linux / macOS / WSL2.
-# Usage:  curl -fsSL https://raw.githubusercontent.com/SharpWizard/red-arsenal/main/install.sh | bash
+# HaxBox — one-line installer for Linux / macOS / WSL2.
+# Usage:  curl -fsSL https://raw.githubusercontent.com/SharpWizard/haxbox/main/install.sh | bash
 set -euo pipefail
 
-REPO="https://github.com/SharpWizard/red-arsenal.git"
-DEST="${RED_ARSENAL_DIR:-$HOME/.local/share/red-arsenal}"
+REPO="https://github.com/SharpWizard/haxbox.git"
+DEST="${HAXBOX_DIR:-$HOME/.local/share/haxbox}"
 
 red()   { printf "\033[38;5;196m%s\033[0m" "$*"; }
 amber() { printf "\033[38;5;208m%s\033[0m" "$*"; }
@@ -13,13 +13,12 @@ dim()   { printf "\033[2m%s\033[0m" "$*"; }
 
 cat <<'BANNER'
 
-   ____           _      _                              _
-  |  _ \ ___  __| |    / \   _ __ ___  ___ _ __   __ _| |
-  | |_) / _ \/ _` |   / _ \ | '__/ __|/ _ \ '_ \ / _` | |
-  |  _ <  __/ (_| |  / ___ \| |  \__ \  __/ | | | (_| | |
-  |_| \_\___|\__,_| /_/   \_\_|  |___/\___|_| |_|\__,_|_|
+   _   _    _    __  __  ____    ___   __  __
+  | | | |  / \   \ \/ / | __ )  / _ \  \ \/ /
+  | |_| | / _ \   \  /  |  _ \ | | | |  \  /
+  |  _  |/ ___ \  /  \  | |_) || |_| |  /    |_| |_/_/   \_\/_/\_\ |____/  \___/  /_/\_\
 
-  The 2026 Cybersecurity Arsenal — installer
+  The 2026 Cybersecurity Toolbox — installer
 BANNER
 echo
 
@@ -47,8 +46,8 @@ fi
 # Symlink launcher
 BIN_DIR="${HOME}/.local/bin"
 mkdir -p "$BIN_DIR"
-ln -sf "$DEST/arsenal.py" "$BIN_DIR/arsenal"
-chmod +x "$DEST/arsenal.py"
+ln -sf "$DEST/haxbox.py" "$BIN_DIR/haxbox"
+chmod +x "$DEST/haxbox.py"
 
 echo
 green "  ✓ installed."; echo
@@ -61,5 +60,5 @@ case ":$PATH:" in
     ;;
 esac
 echo
-echo "  Run:  arsenal"
+echo "  Run:  haxbox"
 echo

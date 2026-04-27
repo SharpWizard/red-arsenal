@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Red Arsenal — The 2026 Cybersecurity Toolkit" width="100%" />
+<img src="assets/banner.svg" alt="HaxBox — The 2026 Cybersecurity Toolkit" width="100%" />
 
-# Red Arsenal
+# HaxBox
 
-### The 2026 Cybersecurity Arsenal — 200+ Tools, 23 Categories, One Installer.
+### The 2026 Cybersecurity Toolbox — 200+ Tools, 23 Categories, One Installer.
 
 > The categories `hackingtool` forgot: **Cloud · Container · Mobile · API · AI/LLM Red-Team · Supply-Chain · OSINT 2026 · Blue-Team · Modern Recon**.
 
@@ -14,21 +14,21 @@
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=for-the-badge)](CONTRIBUTING.md)
 [![Maintained](https://img.shields.io/badge/maintained-2026-success?style=for-the-badge)](#-roadmap)
 
-[![Stars](https://img.shields.io/github/stars/SharpWizard/red-arsenal?style=social)](https://github.com/SharpWizard/red-arsenal/stargazers)
-[![Forks](https://img.shields.io/github/forks/SharpWizard/red-arsenal?style=social)](https://github.com/SharpWizard/red-arsenal/network/members)
-[![Watchers](https://img.shields.io/github/watchers/SharpWizard/red-arsenal?style=social)](https://github.com/SharpWizard/red-arsenal/watchers)
+[![Stars](https://img.shields.io/github/stars/SharpWizard/haxbox?style=social)](https://github.com/SharpWizard/haxbox/stargazers)
+[![Forks](https://img.shields.io/github/forks/SharpWizard/haxbox?style=social)](https://github.com/SharpWizard/haxbox/network/members)
+[![Watchers](https://img.shields.io/github/watchers/SharpWizard/haxbox?style=social)](https://github.com/SharpWizard/haxbox/watchers)
 
-[**Quick Install**](#-installation) · [**Categories**](#-categories) · [**Why Red Arsenal**](#-why-red-arsenal) · [**Architecture**](#-architecture) · [**Roadmap**](#-roadmap) · [**Contribute**](CONTRIBUTING.md)
+[**Quick Install**](#-installation) · [**Categories**](#-categories) · [**Why HaxBox**](#-why-haxbox) · [**Architecture**](#-architecture) · [**Roadmap**](#-roadmap) · [**Contribute**](CONTRIBUTING.md)
 
 </div>
 
 ---
 
-## Why Red Arsenal?
+## Why HaxBox?
 
-Most "all-in-one hacking" repos stopped curating around 2020. Modern offensive and defensive work happens in places those lists don't cover — **cloud control planes, Kubernetes, mobile runtimes, GraphQL APIs, LLM prompt surfaces, and software supply chains**. Red Arsenal is the curated, opinionated, *current* answer.
+Most "all-in-one hacking" repos stopped curating around 2020. Modern offensive and defensive work happens in places those lists don't cover — **cloud control planes, Kubernetes, mobile runtimes, GraphQL APIs, LLM prompt surfaces, and software supply chains**. HaxBox is the curated, opinionated, *current* answer.
 
-| | Old `hackingtool` style repos | **Red Arsenal** |
+| | Old `hackingtool` style repos | **HaxBox** |
 |---|---|---|
 | Last meaningful update | 2020–2021 | **2026** |
 | Cloud security (AWS / Azure / GCP) | ❌ | ✅ Prowler, ScoutSuite, CloudFox, Pacu |
@@ -50,13 +50,13 @@ Most "all-in-one hacking" repos stopped curating around 2020. Modern offensive a
 
 ```text
 ╔══════════════════════════════════════════════════════════════╗
-║   ____           _      _                              _    ║
-║  |  _ \ ___  __| |    / \   _ __ ___  ___ _ __   __ _| |   ║
-║  | |_) / _ \/ _` |   / _ \ | '__/ __|/ _ \ '_ \ / _` | |   ║
-║  |  _ <  __/ (_| |  / ___ \| |  \__ \  __/ | | | (_| | |   ║
-║  |_| \_\___|\__,_| /_/   \_\_|  |___/\___|_| |_|\__,_|_|   ║
+║   _   _    _    __  __  ____    ___   __  __               ║
+║  | | | |  / \   \ \/ / | __ )  / _ \  \ \/ /               ║
+║  | |_| | / _ \   \  /  |  _ \ | | | |  \  /                ║
+║  |  _  |/ ___ \  /  \  | |_) || |_| |  /  \                ║
+║  |_| |_/_/   \_\/_/\_\ |____/  \___/  /_/\_\               ║
 ║                                                              ║
-║      The 2026 Cybersecurity Arsenal · v1.0 · MIT             ║
+║      The 2026 Cybersecurity Toolbox · v1.0 · MIT             ║
 ╚══════════════════════════════════════════════════════════════╝
 
   [ 1] Anonymity & Privacy            (  6 tools )
@@ -91,28 +91,28 @@ Most "all-in-one hacking" repos stopped curating around 2020. Modern offensive a
 
 ## Quick Install
 
-> ⚠️ **Authorized testing only.** Use Red Arsenal exclusively on systems you own or have **written permission** to assess. See [SECURITY.md](SECURITY.md) and the [responsible-use notice](#responsible-use).
+> ⚠️ **Authorized testing only.** Use HaxBox exclusively on systems you own or have **written permission** to assess. See [SECURITY.md](SECURITY.md) and the [responsible-use notice](#responsible-use).
 
 ### One-line (Linux / macOS / WSL2)
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/SharpWizard/red-arsenal/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/SharpWizard/haxbox/main/install.sh | bash
 ```
 
 ### Manual
 
 ```bash
-git clone https://github.com/SharpWizard/red-arsenal.git
-cd red-arsenal
-python3 arsenal.py
+git clone https://github.com/SharpWizard/haxbox.git
+cd haxbox
+python3 haxbox.py
 ```
 
 ### Windows (PowerShell)
 
 ```powershell
-git clone https://github.com/SharpWizard/red-arsenal.git
-cd red-arsenal
-python arsenal.py
+git clone https://github.com/SharpWizard/haxbox.git
+cd haxbox
+python haxbox.py
 ```
 
 The launcher uses **Python standard library only** — no `pip install` required.
@@ -318,8 +318,8 @@ Free and paid platforms to actually learn this stuff.
 
 ```mermaid
 flowchart LR
-    User([User]) -->|menu / search| CLI[arsenal.py · TUI]
-    CLI --> Catalog[(tools catalog<br/>arsenal/data/tools.py)]
+    User([User]) -->|menu / search| CLI[haxbox.py · TUI]
+    CLI --> Catalog[(tools catalog<br/>haxbox/data/tools.py)]
     CLI --> Installer[Installer Engine]
     CLI --> Doctor[Environment Doctor]
     Installer -->|apt / pipx / git| System[(Local System)]
@@ -335,7 +335,7 @@ flowchart LR
     class Catalog,State,System,Browser gray
 ```
 
-The launcher is **stdlib-only Python**. The tools catalog is a single source of truth (`arsenal/data/tools.py`) — every category, README section, and docs page is derived from it. Adding a tool is a one-line PR.
+The launcher is **stdlib-only Python**. The tools catalog is a single source of truth (`haxbox/data/tools.py`) — every category, README section, and docs page is derived from it. Adding a tool is a one-line PR.
 
 ---
 
@@ -343,12 +343,12 @@ The launcher is **stdlib-only Python**. The tools catalog is a single source of 
 
 - [x] **v1.0** — Core launcher, 23 categories, 200+ tools, Linux/macOS/WSL2 install
 - [ ] **v1.1** — Native Windows tool detection (winget integration)
-- [ ] **v1.2** — Docker-based "ephemeral toolbox" mode (`arsenal box <category>`)
-- [ ] **v1.3** — Plugin system: `~/.arsenal/plugins/*.py`
-- [ ] **v1.4** — Catalog auto-update from GitHub releases (`arsenal update`)
+- [ ] **v1.2** — Docker-based "ephemeral toolbox" mode (`haxbox box <category>`)
+- [ ] **v1.3** — Plugin system: `~/.haxbox/plugins/*.py`
+- [ ] **v1.4** — Catalog auto-update from GitHub releases (`haxbox update`)
 - [ ] **v2.0** — Web UI (FastAPI) with category drilldown + per-tool docs
 
-Vote on what comes next in [Discussions](https://github.com/SharpWizard/red-arsenal/discussions).
+Vote on what comes next in [Discussions](https://github.com/SharpWizard/haxbox/discussions).
 
 ---
 
@@ -358,9 +358,9 @@ PRs that **add a tool**, **fix an install command**, or **add a category** are t
 
 ```bash
 # Add a tool in 4 lines
-# 1. Edit arsenal/data/tools.py
+# 1. Edit haxbox/data/tools.py
 # 2. Add: Tool(name="...", repo="...", install="apt install ...", category="recon")
-# 3. Run python arsenal.py --validate
+# 3. Run python haxbox.py --validate
 # 4. PR
 ```
 
@@ -368,13 +368,13 @@ PRs that **add a tool**, **fix an install command**, or **add a category** are t
 
 ## Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=SharpWizard/red-arsenal&type=Date)](https://star-history.com/#SharpWizard/red-arsenal&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=SharpWizard/haxbox&type=Date)](https://star-history.com/#SharpWizard/haxbox&Date)
 
 ---
 
 ## Responsible Use
 
-Red Arsenal **catalogs and installs publicly available security tools**. It does **not** include exploits, payloads, or evasion code. You are responsible for what you do with the tools it installs.
+HaxBox **catalogs and installs publicly available security tools**. It does **not** include exploits, payloads, or evasion code. You are responsible for what you do with the tools it installs.
 
 - ✅ Authorized penetration tests with written scope
 - ✅ Bug bounty programs (within their rules)
@@ -391,7 +391,7 @@ Unauthorized access to computer systems is illegal in virtually every jurisdicti
 
 [MIT](LICENSE) © 2026 [SharpWizard](https://github.com/SharpWizard).
 
-Tools cataloged here remain under their respective licenses — Red Arsenal does not redistribute them.
+Tools cataloged here remain under their respective licenses — HaxBox does not redistribute them.
 
 ---
 

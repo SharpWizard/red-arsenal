@@ -25,17 +25,17 @@ PRs welcome.
 ### Will you add my tool?
 
 Yes, if it meets the [inclusion criteria](../CONTRIBUTING.md#tool-inclusion-criteria).
-Open a [tool request issue](https://github.com/SharpWizard/red-arsenal/issues/new?template=tool-request.yml).
+Open a [tool request issue](https://github.com/SharpWizard/haxbox/issues/new?template=tool-request.yml).
 
 ### Does this collect telemetry?
 
-No. Red Arsenal makes zero network calls except when *you* tell it to open a
+No. HaxBox makes zero network calls except when *you* tell it to open a
 repo URL or run an install command (which obviously hits the relevant
 package mirror).
 
 ### How is this different from BlackArch / Kali / Parrot?
 
-Those are full distros. Red Arsenal is a tool you run **on top of** any
+Those are full distros. HaxBox is a tool you run **on top of** any
 modern Linux/macOS/WSL2 environment — useful when you don't want to nuke
 your daily-driver OS or use a heavy distro.
 

@@ -1,7 +1,7 @@
 """Environment doctor.
 
 Checks for common dependencies the catalog assumes (git, python3, go, pipx, etc.)
-and reports which Red Arsenal tools are already on PATH.
+and reports which HaxBox tools are already on PATH.
 """
 from __future__ import annotations
 

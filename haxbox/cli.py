@@ -1,6 +1,6 @@
-"""Red Arsenal — interactive launcher (TUI).
+"""HaxBox — interactive launcher (TUI).
 
-Stdlib only. Run: `python3 arsenal.py`
+Stdlib only. Run: `python3 haxbox.py`
 """
 from __future__ import annotations
 
@@ -16,18 +16,18 @@ from .installer import install_tool, mark_installed_known
 
 
 BANNER = r"""
-  ____           _      _                              _
- |  _ \ ___  __| |    / \   _ __ ___  ___ _ __   __ _| |
- | |_) / _ \/ _` |   / _ \ | '__/ __|/ _ \ '_ \ / _` | |
- |  _ <  __/ (_| |  / ___ \| |  \__ \  __/ | | | (_| | |
- |_| \_\___|\__,_| /_/   \_\_|  |___/\___|_| |_|\__,_|_|
+  _   _    _    __  __  ____    ___   __  __
+ | | | |  / \   \ \/ / | __ )  / _ \  \ \/ /
+ | |_| | / _ \   \  /  |  _ \ | | | |  \  /
+ |  _  |/ ___ \  /  \  | |_) || |_| |  /  \
+ |_| |_/_/   \_\/_/\_\ |____/  \___/  /_/\_\
 """
 
 
 def render_banner() -> None:
     for line in BANNER.strip("\n").splitlines():
         print(gradient(line))
-    tagline = f"  The 2026 Cybersecurity Arsenal · v{__version__} · MIT"
+    tagline = f"  HaxBox · The 2026 Cybersecurity Toolbox · v{__version__} · MIT"
     print(dim(tagline))
     print()
     print(
@@ -190,8 +190,8 @@ def main_loop() -> None:
 
 def main(argv=None) -> int:
     parser = argparse.ArgumentParser(
-        prog="arsenal",
-        description="Red Arsenal — the 2026 cybersecurity arsenal.",
+        prog="haxbox",
+        description="HaxBox — the 2026 cybersecurity toolbox.",
     )
     parser.add_argument("--version", action="store_true", help="print version and exit")
     parser.add_argument("--list", action="store_true",
@@ -205,7 +205,7 @@ def main(argv=None) -> int:
     args = parser.parse_args(argv)
 
     if args.version:
-        print(f"Red Arsenal v{__version__}")
+        print(f"HaxBox v{__version__}")
         return 0
     if args.list:
         for cat in CATEGORIES:

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" role="img" aria-label="Red Arsenal — The 2026 Cybersecurity Arsenal">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" role="img" aria-label="HaxBox — The 2026 Cybersecurity Toolbox">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%"   stop-color="#0b0b0f"/>
@@ -34,7 +34,7 @@
     <circle cx="40" cy="20" r="6" fill="#f59e0b"/>
     <circle cx="60" cy="20" r="6" fill="#22c55e"/>
     <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#e5e7eb">
-      <text x="20" y="60">$ <tspan fill="#f97316">arsenal</tspan></text>
+      <text x="20" y="60">$ <tspan fill="#f97316">haxbox</tspan></text>
       <text x="20" y="84" fill="#9ca3af">→ 23 categories · 200+ tools</text>
       <text x="20" y="108"><tspan fill="#ef4444">[ 3]</tspan> Modern Recon (ProjectDiscovery)</text>
       <text x="20" y="128"><tspan fill="#ef4444">[ 6]</tspan> Cloud Security              <tspan fill="#f97316">★ NEW</tspan></text>
@@ -50,11 +50,11 @@
   <g transform="translate(490,140)">
     <text font-family="Inter, system-ui, Segoe UI, Helvetica, Arial, sans-serif"
           font-weight="800" font-size="76" letter-spacing="-2" fill="url(#grad)">
-      Red Arsenal
+      HaxBox
     </text>
     <text y="46" font-family="Inter, system-ui, Segoe UI, Helvetica, Arial, sans-serif"
           font-weight="500" font-size="22" fill="#9ca3af">
-      The 2026 Cybersecurity Arsenal · 23 categories · 200+ tools · one installer
+      The 2026 Cybersecurity Toolbox · 23 categories · 200+ tools · one installer
     </text>
     <g transform="translate(0,72)" font-family="Inter, system-ui, Segoe UI, Helvetica, Arial, sans-serif"
        font-size="13" fill="#fef2f2">

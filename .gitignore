@@ -39,8 +39,8 @@ Thumbs.db
 # Logs / runtime
 logs/
 *.log
-arsenal.log
-.arsenal/
+haxbox.log
+.haxbox/
 installed.json
 
 # Local installs (tools/ is where users clone tools to)

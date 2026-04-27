@@ -1,11 +1,11 @@
 # Security & Responsible Use Policy
 
-## Reporting a vulnerability in Red Arsenal itself
+## Reporting a vulnerability in HaxBox itself
 
-Found a bug in the launcher (`arsenal.py`, the installer, the catalog data)
+Found a bug in the launcher (`haxbox.py`, the installer, the catalog data)
 that has security impact? Please report it privately:
 
-- Open a [security advisory on GitHub](https://github.com/SharpWizard/red-arsenal/security/advisories/new)
+- Open a [security advisory on GitHub](https://github.com/SharpWizard/haxbox/security/advisories/new)
 - Or email the maintainer (see GitHub profile)
 
 Please **don't** open a public issue for security bugs until a fix is shipped.
@@ -25,7 +25,7 @@ Not in scope:
 
 ## Responsible-use policy
 
-Red Arsenal is a **curator and installer** of publicly available security
+HaxBox is a **curator and installer** of publicly available security
 tools. By using it, you affirm that:
 
 - You will only use the cataloged tools against systems you **own** or have
@@ -36,9 +36,9 @@ tools. By using it, you affirm that:
 
 The maintainers accept no liability for misuse.
 
-## What Red Arsenal is not
+## What HaxBox is not
 
-Red Arsenal does not redistribute or include:
+HaxBox does not redistribute or include:
 
 - Exploits, payloads, or shellcode
 - Credential dumps, breach data, or wordlists of victim PII

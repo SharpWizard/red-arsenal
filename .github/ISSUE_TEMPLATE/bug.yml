@@ -8,7 +8,7 @@ body:
       label: What happened?
       description: Describe the bug. Include the exact command you ran.
       placeholder: |
-        I ran `python3 arsenal.py` and selected category 6, then …
+        I ran `python3 haxbox.py` and selected category 6, then …
     validations:
       required: true
   - type: textarea
@@ -20,7 +20,7 @@ body:
   - type: textarea
     id: doctor
     attributes:
-      label: Output of `python3 arsenal.py --doctor`
+      label: Output of `python3 haxbox.py --doctor`
       render: shell
     validations:
       required: true
@@ -34,7 +34,7 @@ body:
   - type: input
     id: version
     attributes:
-      label: Red Arsenal version
-      placeholder: "v1.0.0 (output of `python3 arsenal.py --version`)"
+      label: HaxBox version
+      placeholder: "v1.0.0 (output of `python3 haxbox.py --version`)"
     validations:
       required: true

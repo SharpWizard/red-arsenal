@@ -20,9 +20,9 @@ jobs:
         with:
           python-version: ${{ matrix.python }}
       - name: Validate catalog
-        run: python3 arsenal.py --validate
+        run: python3 haxbox.py --validate
       - name: Smoke-run --list / --search / --version
         run: |
-          python3 arsenal.py --version
-          python3 arsenal.py --list | head -n 5
-          python3 arsenal.py --search nuclei
+          python3 haxbox.py --version
+          python3 haxbox.py --list | head -n 5
+          python3 haxbox.py --search nuclei

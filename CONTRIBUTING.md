@@ -1,4 +1,4 @@
-# Contributing to Red Arsenal
+# Contributing to HaxBox
 
 Thanks for thinking about it! The two highest-value contributions are:
 
@@ -7,7 +7,7 @@ Thanks for thinking about it! The two highest-value contributions are:
 
 ## Add a tool in 4 lines
 
-Open `arsenal/data/tools.py` and append to the right `Category(...)` block:
+Open `haxbox/data/tools.py` and append to the right `Category(...)` block:
 
 ```python
 Tool(
@@ -22,14 +22,14 @@ Tool(
 Then validate locally:
 
 ```bash
-python3 arsenal.py --validate
+python3 haxbox.py --validate
 ```
 
 Open a PR — that's it.
 
 ## Tool inclusion criteria
 
-A tool fits Red Arsenal if it:
+A tool fits HaxBox if it:
 
 - Is **publicly available** (open source preferred; commercial OK if marked).
 - Is **actively maintained** (commits within the last ~24 months) **or** is the
@@ -62,9 +62,9 @@ If a one-liner fails on Kali current, please open a PR with the working version.
 
 ## Code style
 
-- Stdlib only in `arsenal/`.
+- Stdlib only in `haxbox/`.
 - Type hints encouraged but not required.
-- Keep `arsenal/cli.py` readable — this is what people will rip off for their
+- Keep `haxbox/cli.py` readable — this is what people will rip off for their
   own toolkits.
 
 ## Reporting bugs
@@ -72,7 +72,7 @@ If a one-liner fails on Kali current, please open a PR with the working version.
 Use the [bug template](.github/ISSUE_TEMPLATE/bug.yml). Include the output of:
 
 ```bash
-python3 arsenal.py --doctor
+python3 haxbox.py --doctor
 ```
 
 ## Code of Conduct

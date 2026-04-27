@@ -1,5 +1,5 @@
 name: Add a tool to the catalog
-description: Suggest a new security tool to include in Red Arsenal.
+description: Suggest a new security tool to include in HaxBox.
 labels: ["tool-request"]
 body:
   - type: input
